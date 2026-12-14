@@ -1,0 +1,22 @@
+{
+  "format_version": "1.21.110",
+  "minecraft:biome": {
+    "description": {
+      "identifier": "various_dim:superflat_plains"
+    },
+    "components": {
+      "minecraft:climate": {
+        "temperature": 0.8,
+        "downfall": 0.4,
+        "snow_accumulation": [0.0, 0.0]
+      },
+      "minecraft:tags": {
+        "tags": [
+          "various_dim",
+          "superflat_plains",
+          "no_legacy_worldgen"
+        ]
+      }
+    }
+  }
+}

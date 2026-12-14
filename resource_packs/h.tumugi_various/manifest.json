@@ -2,7 +2,7 @@
   "format_version": 2,
   "header": {
     "name": "Various Dimensions",
-    "description": "Various Dimensions — customize this description in manifest.json or via the editor.",
+    "description": "大量のディメンションを追加するアドオン（リソースパック）",
     "uuid": "4c432da2-839e-4af1-9b8a-876561b185c9",
     "version": [
       1,

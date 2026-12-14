@@ -1,0 +1,11 @@
+{
+  "resource_pack_name": "h.tumugi_various",
+  "texture_name": "atlas.terrain",
+  "padding": 8,
+  "num_mip_levels": 4,
+  "texture_data": {
+    "various_dim_superflat_block": {
+      "textures": "textures/blocks/superflat_block"
+    }
+  }
+}
