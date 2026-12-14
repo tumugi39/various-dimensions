@@ -1,0 +1,67 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Various Dimensions",
+    "description": "大量のディメンションを追加するアドオン",
+    "uuid": "df4bd2fb-91cf-427a-9c4c-2c90058611d9",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      70
+    ]
+  },
+  "modules": [
+    {
+      "description": "Dimension and behavior data",
+      "type": "data",
+      "uuid": "63d7f334-35b0-4e4a-b9a5-eaa63c9a24d1",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    },
+    {
+      "description": "Script resources",
+      "language": "javascript",
+      "type": "script",
+      "uuid": "f158e634-6e47-41d4-af3c-5f4891a4d0af",
+      "version": [
+        1,
+        0,
+        0
+      ],
+      "entry": "scripts/main.js"
+    }
+  ],
+  "dependencies": [
+    {
+      "module_name": "@minecraft/server",
+      "version": [
+        2,
+        12,
+        0
+      ]
+    },
+    {
+      "module_name": "@minecraft/server-ui",
+      "version": [
+        2,
+        0,
+        0
+      ]
+    }
+  ],
+  "metadata": {
+    "generated_with": {
+      "mctoolscli": [
+        "0.23.1"
+      ]
+    }
+  }
+}

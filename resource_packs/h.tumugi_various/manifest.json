@@ -1,0 +1,47 @@
+{
+  "format_version": 2,
+  "header": {
+    "name": "Various Dimensions",
+    "description": "Various Dimensions — customize this description in manifest.json or via the editor.",
+    "uuid": "4c432da2-839e-4af1-9b8a-876561b185c9",
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      26,
+      70
+    ]
+  },
+  "modules": [
+    {
+      "description": "My Resource Pack",
+      "type": "resources",
+      "uuid": "f6be5e9a-ca80-490f-a995-c3d47d3df1cd",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "dependencies": [
+    {
+      "uuid": "df4bd2fb-91cf-427a-9c4c-2c90058611d9",
+      "version": [
+        1,
+        0,
+        0
+      ]
+    }
+  ],
+  "metadata": {
+    "generated_with": {
+      "mctoolscli": [
+        "0.23.1"
+      ]
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "version": "0.3.0",
+  "configurations": [
+    {
+      "type": "minecraft-js",
+      "port": 19144,
+      "name": "Debug with Minecraft",
+      "preLaunchTask": "build",
+      "request": "attach",
+      "targetModuleUuid": "f158e634-6e47-41d4-af3c-5f4891a4d0af",
+      "sourceMapRoot": "${workspaceFolder}/dist/debug/",
+      "generatedSourceRoot": "${workspaceFolder}/dist/scripts/"
+    }
+  ]
+}
